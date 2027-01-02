@@ -17,7 +17,7 @@
 
 ## Summary
 
-TODO: Add a short summary of this module.
+Declares the Intacct profile module that lists the INTACCT_API_KEY variable; it has no other code.
 
 ## Contributing
 
